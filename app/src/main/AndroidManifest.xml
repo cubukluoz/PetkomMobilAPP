@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <uses-feature
+        android:name="android.hardware.bluetooth_le"
+        android:required="false" /> <!-- Request legacy Bluetooth permissions on older devices. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation"
+        tools:targetApi="s" /> <!-- Needed only if your app makes the device discoverable to Bluetooth devices. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" /> <!-- Needed only if your app communicates with already-paired Bluetooth devices. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <uses-feature
+        android:name="android.hardware.bluetooth"
+        android:required="false" />
+
+    <application
+        android:name=".PetkomMobilAPP"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/icon"
+        android:label="@string/app_name2"
+        android:roundIcon="@mipmap/icon_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PetkomMobilAPP"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".ActivityAlacakTakipExcel"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokDegisimHareket"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPiyasaExcel"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityEftListesi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPiyasaHareket"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPiyasaEkle"
+            android:exported="false" />
+        <activity
+            android:name=".ErrorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityaPiyasa"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityHizliTahsilat"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPetkomBorcAlacak"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPetkomCariList"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokDegisimOnayList"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityDegisimOnay"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokDegisim"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTablet"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityUrunSatisRaporu"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityAltGrup2"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityAltGrup"
+            android:exported="false" />
+        <activity
+            android:name=".AltGrupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityReyonTanimlamalari"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityUrunIadeList"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityUrunIade"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityBekleyenIslemlerim"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStok"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityAyarlar"
+            android:exported="false"
+            android:theme="@style/Theme.PetkomMobilAPP" />
+        <activity
+            android:name=".ActivityLogin"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityFatura"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTahsilatTediye"
+            android:exported="false" />
+        <activity
+            android:name=".ActivitySayim"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityCari"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPcPOS"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityListeler"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokEksikEnvanter"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityCariHesapBakiyeListesi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityFaturaListesi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokGiris"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityFiyatGor"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityRenkler"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityYeniRenk"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityEtiketBas"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityRaporlarMenu"
+            android:exported="false" />
+        <activity
+            android:name=".Activity_Genel_Ciro_Raporu"
+            android:exported="false" />
+        <activity
+            android:name=".Activity_Urun_Ciro_Raporu"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTopluEtiketBas"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTopluFiyatDegistirme"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokReyonTanimla"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityA4Etiket"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokRafSayisi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTopluStokSilme"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityReyonlar"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityGrup"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityEksikListesi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityCariStokEksikListesi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTamamlananEksikler"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityStokEksikHareketListesi"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPlu"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPluUrun"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityRop"
+            android:exported="false" />
+        <activity
+            android:name=".Activity_Rop_Menu_Adisyon"
+            android:exported="false" />
+        <activity
+            android:name=".Activity_Adisyon"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPcPosFisListesi"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

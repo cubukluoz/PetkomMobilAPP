@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".FRAGMENT.FragmentStokResim">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_margin="15dp"
+        android:layout_weight="0.4"
+        android:background="@drawable/ordercolor">
+
+    </ImageView>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginRight="15dp"
+        android:layout_weight="0.6"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+
+            <Button
+                android:id="@+id/btnSolaCevir"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="15dp"
+                android:layout_weight="0.5"
+                android:backgroundTint="@color/main_green_stroke_color"
+                android:drawableLeft="@drawable/ic_baseline_rotate_left_24"
+                android:text="Sola Çevir"
+                android:textSize="10dp">
+
+            </Button>
+
+
+            <Button
+                android:id="@+id/btnSagaCevir"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:backgroundTint="@color/main_green_stroke_color"
+                android:drawableLeft="@drawable/ic_baseline_rotate_right_24"
+                android:text="Sağa Çevir"
+                android:textSize="10dp">
+
+            </Button>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+
+            <Button
+                android:id="@+id/btnSil"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="15dp"
+                android:layout_weight="0.5"
+                android:drawableLeft="@drawable/ic_baseline_delete_forever_24"
+                android:text="Sil"
+                android:textSize="10dp">
+
+            </Button>
+
+
+            <Button
+                android:id="@+id/btnGaleri"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="15dp"
+                android:layout_weight="0.5"
+                android:drawableLeft="@drawable/ic_baseline_image_24"
+                android:text="Galeri"
+                android:textSize="10dp">
+
+            </Button>
+
+
+            <Button
+                android:id="@+id/btnKamera"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:drawableLeft="@drawable/ic_baseline_camera_alt_24"
+                android:text="Kamera"
+                android:textSize="10dp">
+
+            </Button>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPluEkle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="15dp"
+                android:layout_weight="0.5"
+                android:drawableLeft="@drawable/ic_baseline_content_paste_go_24"
+                android:text="P. Ekle"
+                android:textSize="10dp">
+
+            </Button>
+
+            <Button
+                android:id="@+id/btnPluSil"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:drawableLeft="@drawable/ic_baseline_remove_red_eye_24_2"
+                android:text="P. Sil"
+                android:textSize="10dp">
+
+            </Button>
+
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnFiyatDegisimHareketleri"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="15dp"
+                android:layout_weight="0.5"
+                android:drawableLeft="@drawable/ic_baseline_add_road_24"
+                android:text="Fiyat D. Hark. "
+                android:textSize="10dp">
+
+            </Button>
+
+
+
+
+            <Button
+                android:id="@+id/btnKaydet"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:backgroundTint="@color/red"
+                android:drawableLeft="@drawable/ic_baseline_check_box_24"
+                android:text="Kaydet"
+                android:textSize="10dp">
+
+            </Button>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:id="@+id/txtPcTusReyonRecno"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:visibility="gone">
+
+            </TextView>
+
+
+            <TextView
+                android:id="@+id/txtPluAdi"
+                android:layout_width="match_parent"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content">
+
+            </TextView>
+
+
+            <CheckBox
+                android:id="@+id/chkPLUSadeceResim"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="PLU Sadece Resim Göster">
+
+            </CheckBox>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</LinearLayout>

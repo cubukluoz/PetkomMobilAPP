@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".FRAGMENT.SiparisOzetFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@color/Green"
+            android:gravity="center"
+            android:text="Kayıt"
+            android:textColor="@color/white"
+            android:textSize="45px"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="25dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:gravity="center|right"
+                android:text="Ara toplam :"
+                android:textStyle="italic">
+
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/txtAraToplam"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:layout_weight="0.7"
+                android:gravity="right"
+                android:text=""
+                android:textColor="@color/purple_700">
+
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:gravity="center|right"
+                android:text="İskonto tutarı :"
+                android:textStyle="italic">
+
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/txtIskontoTutar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:layout_weight="0.7"
+                android:gravity="right"
+                android:text=""
+                android:textColor="@color/purple_700">
+
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:gravity="center|right"
+                android:text="Kdv tutarı :"
+                android:textStyle="italic">
+
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/txtKdvTutar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:layout_weight="0.7"
+                android:gravity="right"
+                android:text=""
+                android:textColor="@color/purple_700">
+
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:gravity="center|right"
+                android:text="Yekün :"
+                android:textColor="@color/red"
+                android:textStyle="bold|italic">
+
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/txtYekun"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:layout_weight="0.7"
+                android:gravity="right"
+                android:text=""
+                android:textColor="@color/purple_700">
+
+
+            </TextView>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:gravity="center|right"
+                android:text="Genel Toplam :"
+                android:textColor="@color/red"
+                android:textSize="50px"
+                android:textStyle="bold|italic">
+
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/txtGenelToplam"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:layout_weight="0.7"
+                android:gravity="right"
+                android:text=""
+                android:textColor="@color/purple_700">
+
+
+            </TextView>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="15dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnKayit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginRight="25dp"
+            android:backgroundTint="@color/Green"
+            android:text="Kayıt">
+
+        </Button>
+
+        <Button
+            android:id="@+id/btnTahsilat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:backgroundTint="@color/red"
+            android:text="Tahsilat"
+            android:visibility="visible">
+
+        </Button>
+
+
+        <Button
+            android:id="@+id/btnYazdir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:text="Yazdır">
+
+        </Button>
+
+        <Button
+            android:id="@+id/btnYeni"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:backgroundTint="@color/orange"
+            android:text="Yeni Fatura">
+
+        </Button>
+
+        <Button
+            android:id="@+id/btnKapat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:backgroundTint="@color/blue_500"
+            android:text="Kapat">
+
+        </Button>
+
+
+    </LinearLayout>
+
+</LinearLayout>
